@@ -1,0 +1,14 @@
+.{
+    .name = .smaa,
+    .version = "2.8.0",
+    .fingerprint = 0x5e9283353c43f76e,
+    .minimum_zig_version = "0.17.1",
+    .paths = .{
+        "build.zig.zon",
+        "LICENSE.txt",
+        "SMAA.hlsl",
+        "Textures/AreaTex.h",
+        "Textures/SearchTex.h",
+        "sokol",
+    },
+}
